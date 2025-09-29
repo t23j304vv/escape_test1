@@ -10,7 +10,7 @@ def main():
     img_it = pygame.image.load("item1.png")
     img_it_on = pygame.image.load("item2.png")
 
-    pic_st = 0
+    pic_st = 1
     
     while True:
 
